@@ -1,0 +1,73 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    font-family: 'Inter', system-ui, -apple-system, sans-serif;
+    color: #101c32;
+    background-color: #ffffff;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    text-rendering: optimizeLegibility;
+    font-feature-settings: 'cv02', 'cv03', 'cv04', 'cv11';
+  }
+
+  body {
+    line-height: 1.65;
+    letter-spacing: -0.006em;
+  }
+
+  h1,
+  h2,
+  h3,
+  h4,
+  .font-display {
+    font-family: 'Playfair Display', Georgia, 'Times New Roman', serif;
+    font-variant-numeric: lining-nums tabular-nums;
+    letter-spacing: -0.018em;
+  }
+
+  h1 {
+    line-height: 1.1;
+  }
+
+  h2 {
+    line-height: 1.18;
+  }
+
+  h3 {
+    line-height: 1.26;
+  }
+}
+
+@layer utilities {
+  .bg-subtle-grid {
+    background-image:
+      linear-gradient(to right, rgba(16, 28, 50, 0.035) 1px, transparent 1px),
+      linear-gradient(to bottom, rgba(16, 28, 50, 0.035) 1px, transparent 1px);
+    background-size: 56px 56px;
+  }
+
+  .bg-navy-grid {
+    background-image:
+      linear-gradient(to right, rgba(198, 161, 91, 0.07) 1px, transparent 1px),
+      linear-gradient(to bottom, rgba(198, 161, 91, 0.07) 1px, transparent 1px);
+    background-size: 56px 56px;
+  }
+
+  .gold-rule {
+    height: 1px;
+    background: linear-gradient(90deg, #c6a15b 0%, rgba(198, 161, 91, 0.35) 60%, transparent 100%);
+  }
+
+  .editorial-eyebrow {
+    font-family: 'Inter', system-ui, sans-serif;
+    font-size: 0.7rem;
+    font-weight: 600;
+    letter-spacing: 0.24em;
+    text-transform: uppercase;
+    color: #b28c45;
+  }
+}
